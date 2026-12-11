@@ -7,7 +7,7 @@ const ENVIRONMENTS = ['Pre-production', 'Production'] as const
 const readings = [
   { label: 'Environments provisioned and maintained', value: 'Linux VPS' },
   { label: 'Deploy time, manual SSH/FTP → pipeline', value: '~2 h → min' },
-  { label: 'Major projects with architecture led', value: '2' },
+  { label: 'Major projects with architecture led', value: '3' },
   { label: 'Monitoring', value: 'Beszel · Uptime Kuma' },
 ]
 
@@ -74,7 +74,7 @@ export function Infrastructure() {
             Multi-tier architecture
           </h3>
           <p className="mt-2 max-w-[60ch] text-[15px] text-muted">
-            Designed for two major projects: application, cache, filesystem and database on separate
+            Designed for three major projects: application, cache, filesystem and database on separate
             layers, with pre-production isolated from production.
           </p>
           <div className="mt-5 grid grid-cols-2 gap-4">

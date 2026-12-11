@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { SITE } from '@/lib/constants'
 
-export const metadata = { title: `404 — ${SITE.name}` }
+export const metadata = { title: `404 | ${SITE.name}` }
 
 export default function NotFound() {
   return (

@@ -5,7 +5,7 @@ const facts = [
   { term: 'Collects', detail: 'Production exceptions, errors and logs from the solutions Sadeem delivers to its clients.' },
   { term: 'Stores', detail: 'ClickHouse for high-volume log storage, with PostgreSQL and Redis alongside.' },
   { term: 'Connects', detail: 'Through the company’s SDK, built into each solution.' },
-  { term: 'Serves', detail: 'A React interface where engineers monitor and triage production errors.' },
+  { term: 'Serves', detail: 'A React interface where engineers see and sort production errors.' },
 ]
 
 export function Watchtower() {
@@ -15,7 +15,7 @@ export function Watchtower() {
         id="watchtower"
         headingId="watchtower-heading"
         title="Watchtower"
-        summary="An observability platform Mohamed built at Sadeem Informatique to monitor exceptions, errors and logs from its client solutions in production."
+        summary="A monitoring tool Mohamed built at Sadeem Informatique to monitor exceptions, errors and logs from its client solutions in production."
       />
 
       <figure className="m-0">
@@ -35,7 +35,7 @@ export function Watchtower() {
         <div className="mt-3 grid items-center gap-1 md:mt-4 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_auto_minmax(0,1.15fr)_auto_minmax(0,1.2fr)] md:gap-2">
           <div className="hidden md:block" />
           <div className="hidden md:block" />
-          <Node title="Engineers" detail="Monitor and triage" />
+          <Node title="Engineers" detail="See and sort errors" />
           <Flow />
           <Node title="React UI" detail="Reads from Watchtower" />
         </div>

@@ -10,7 +10,7 @@ interface Reading {
 
 const readings: Reading[] = [
   { value: '5+ yrs', label: 'production backends' },
-  { value: '2', label: 'solution architectures led' },
+  { value: '3', label: 'solution architectures led' },
   { value: '5+', label: 'developers mentored' },
   { value: '5', label: 'open-source packages' },
 ]
@@ -33,7 +33,7 @@ export function Profile() {
             Mohamed El Amine Meghni
           </h1>
           <p className="mt-4 font-label text-2xl font-semibold uppercase tracking-[0.03em] text-role-employment sm:text-[1.75rem]">
-            Engineering Leader · Backend &amp; Platform
+            Engineering Manager
           </p>
 
           <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-muted">

@@ -33,7 +33,7 @@ const personSchema = {
   jobTitle: 'Chief Technology Officer',
   worksFor: { '@type': 'Organization', name: 'Sadeem Informatique' },
   description:
-    'Engineering leader with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique.',
+    'Engineering manager with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique.',
   url: SITE.url,
   email: SITE.email,
   sameAs: [SOCIAL.linkedin, SOCIAL.github],
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   keywords: [
     'CTO',
     'Chief Technology Officer',
-    'Engineering Leader',
+    'Engineering Manager',
     'Senior Backend Engineer',
     'Laravel',
     'DevOps',

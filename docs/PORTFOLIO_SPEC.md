@@ -16,8 +16,8 @@
 export const SITE = {
   url: 'https://mohamedelaminemeghni.com',
   name: 'Mohamed El Amine Meghni',
-  title: 'Mohamed El Amine Meghni — Engineering Leader · Backend & Platform',
-  description: 'Engineering leader with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique, leading architecture, development, integration and DevOps. Open to full-time remote roles worldwide.',
+  title: 'Mohamed El Amine Meghni — Engineering Manager',
+  description: 'Engineering manager with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique, leading architecture, development, integration and DevOps. Open to full-time remote roles worldwide.',
   email: 'meghni.mohamed.el.amine@gmail.com',
   phone: '+213 549 136 722',
 } as const
@@ -60,7 +60,7 @@ export default function OGImage() {
         {SITE.name}
       </h1>
       <p style={{ color: '#1a5fa8', fontSize: 28, margin: 0 }}>
-        Engineering Leader · Backend & Platform
+        Engineering Manager
       </p>
       <p style={{ color: '#94a3b8', fontSize: 22, marginTop: 32 }}>
         Open to remote worldwide
@@ -445,8 +445,8 @@ and an ink contact panel closing it.
 ## SEO & Metadata (`layout.tsx`)
 ```ts
 export const metadata: Metadata = {
-  title: 'Mohamed El Amine Meghni — Engineering Leader · Backend & Platform',
-  description: 'Engineering leader in backend, platform and DevOps. CTO at Sadeem Informatique. Open to remote roles worldwide.',
+  title: 'Mohamed El Amine Meghni — Engineering Manager',
+  description: 'Engineering manager in backend, platform and DevOps. CTO at Sadeem Informatique. Open to remote roles worldwide.',
   openGraph: { /* same */ },
 }
 ```
@@ -460,9 +460,9 @@ export const metadata: Metadata = {
 **Metadata (`layout.tsx`)**
 ```ts
 export const metadata: Metadata = {
-  title: 'Mohamed El Amine Meghni — Engineering Leader · Backend & Platform',
-  description: 'Engineering leader with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique, leading architecture, development, integration and DevOps. Open to full-time remote roles worldwide.',
-  keywords: ['CTO', 'Engineering Leader', 'Senior Backend Engineer', 'Laravel', 'DevOps', 'Solution Architecture', 'Remote Backend Engineer', 'Algeria'],
+  title: 'Mohamed El Amine Meghni — Engineering Manager',
+  description: 'Engineering manager with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique, leading architecture, development, integration and DevOps. Open to full-time remote roles worldwide.',
+  keywords: ['CTO', 'Engineering Manager', 'Senior Backend Engineer', 'Laravel', 'DevOps', 'Solution Architecture', 'Remote Backend Engineer', 'Algeria'],
   authors: [{ name: 'Mohamed El Amine Meghni' }],
   canonical: SITE.url,
   openGraph: {
@@ -500,7 +500,7 @@ AEO targets AI search (ChatGPT, Perplexity, Google SGE) which pulls structured, 
   "@type": "Person",
   "name": "Mohamed El Amine Meghni",
   "jobTitle": "Chief Technology Officer",
-  "description": "Engineering leader with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique.",
+  "description": "Engineering manager with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique.",
   "url": "https://mohamedelaminemeghni.com",
   "email": "meghni.mohamed.el.amine@gmail.com",
   "sameAs": [

@@ -16,7 +16,7 @@ web
 
 ## Product Purpose
 
-This is the personal site of Mohamed El Amine Meghni, an engineering leader (CTO at Sadeem Informatique) in Algiers, Algeria. He is looking for full-time remote roles worldwide. Success means a qualified visitor downloads the résumé or emails him, already believing he can design backends *and* run the infrastructure under them.
+This is the personal site of Mohamed El Amine Meghni, an engineering manager (CTO at Sadeem Informatique) in Algiers, Algeria. He is looking for full-time remote roles worldwide. Success means a qualified visitor downloads the résumé or emails him, already believing he can design backends *and* run the infrastructure under them.
 
 ## Positioning
 
@@ -49,7 +49,7 @@ He is a backend engineer who ended up owning production. At Sadeem Informatique 
 
 - `src/data/experience.ts`: 4 engagements with dates, bullets and stacks.
 - `src/data/projects.ts`: 23 projects. 5 are open source with public GitHub URLs, 1 is internal (Watchtower) and the rest are client or freelance.
-- Verified numbers: 5+ years; deploys cut from ~2 hrs to minutes; 5 OSS packages; 8 engineering articles; 5+ juniors mentored; one freelance platform grew past 1k users; solution architecture led on 2 major projects (multi-tier: app, cache, filesystem, DB; pre-prod and prod isolated).
+- Verified numbers: 5+ years; deploys cut from ~2 hrs to minutes; 5 OSS packages; 8 engineering articles; 5+ juniors mentored; one freelance platform grew past 1k users; solution architecture led on 3 major projects (multi-tier: app, cache, filesystem, DB; pre-prod and prod isolated).
 - Monitoring tools actually used: Beszel, Uptime Kuma. CI: Jenkins, GitHub Actions with Slack alerts.
 - **Absent, must not be fabricated:** live metrics from real servers, Watchtower ingest volumes or event counts, uptime or SLO percentages, client names beyond those in the data, testimonials, screenshots of Watchtower. Any illustrative telemetry must be clearly labeled as illustrative.
 

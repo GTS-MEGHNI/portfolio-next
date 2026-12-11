@@ -10,7 +10,7 @@ export const projects: Project[] = [
     {
         title: 'nestjs-satim',
         description:
-            'Open-source NestJS package for accepting CIB and Edahabia card payments through the Algerian SATIM gateway. Ships typed results, an ORM-agnostic audit trail, and multilingual receipts so teams can integrate national card payments without writing gateway plumbing.',
+            'Open-source NestJS package for accepting CIB and Edahabia card payments through the Algerian SATIM gateway. Comes with typed results, a payment history that works with any database layer, and receipts in several languages, so teams can accept national card payments without writing the gateway code themselves.',
         stack: ['NestJS', 'TypeScript', 'REST API'],
         badge: 'Open Source',
         url: 'https://github.com/GTS-MEGHNI/nestjs-satim',
@@ -18,7 +18,7 @@ export const projects: Project[] = [
     {
         title: 'laravel-satim',
         description:
-            'Open-source Laravel package for accepting CIB and Edahabia card payments through the Algerian SATIM gateway, wrapping the full payment lifecycle behind a simple, framework-native API.',
+            'Open-source Laravel package for accepting CIB and Edahabia card payments through the Algerian SATIM gateway, handling every step of a payment behind a simple API that feels native to Laravel.',
         stack: ['Laravel', 'PHP', 'REST API'],
         badge: 'Open Source',
         url: 'https://github.com/GTS-MEGHNI/laravel-satim',
@@ -26,7 +26,7 @@ export const projects: Project[] = [
     {
         title: 'laravel-essentials-kit',
         description:
-            'Open-source Laravel starter kit that generates API boilerplate into your app as code you own: hardened defaults, a JSON response envelope, global exception rendering, curated packages, and quality gates wired in from the first commit.',
+            'Open-source Laravel starter kit that adds API setup code to your app as code you own: secure defaults, a consistent JSON response format, app-wide error handling, a chosen set of packages, and code quality checks from the first commit.',
         stack: ['Laravel', 'PHP', 'REST API'],
         badge: 'Open Source',
         url: 'https://github.com/GTS-MEGHNI/laravel-essentials-kit',
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     {
         title: 'laravel-captcha',
         description:
-            'Open-source Laravel package providing classic image-based CAPTCHA generation and validation, giving applications bot protection on forms without depending on a third-party service.',
+            'Open-source Laravel package that generates and checks classic image CAPTCHAs, protecting forms from bots without relying on a third-party service.',
         stack: ['Laravel', 'PHP'],
         badge: 'Open Source',
         url: 'https://github.com/GTS-MEGHNI/laravel-captcha',
@@ -42,7 +42,7 @@ export const projects: Project[] = [
     {
         title: 'laravel-captcha-js',
         description:
-            'Open-source JavaScript client for laravel-captcha, handling image CAPTCHA display and invisible proof-of-work solving in plain JavaScript, React, and Next.js applications.',
+            'Open-source JavaScript client for laravel-captcha, showing the image CAPTCHA and solving a hidden proof-of-work challenge in plain JavaScript, React, and Next.js apps.',
         stack: ['TypeScript', 'React', 'Next.js'],
         badge: 'Open Source',
         url: 'https://github.com/GTS-MEGHNI/laravel-captcha-js',
@@ -50,119 +50,119 @@ export const projects: Project[] = [
     {
         title: 'Watchtower — Observability Platform',
         description:
-            'Built an observability platform to monitor production exceptions, errors, and logs across the solutions the company delivers to its clients. Ingests high-volume logs into ClickHouse, backed by PostgreSQL and Redis, and integrates with existing services through an SDK, giving engineers a single place to monitor and triage production errors.',
+            'Built a monitoring tool that collects errors and logs from the projects the company delivers to its clients. Logs are stored in ClickHouse, with PostgreSQL and Redis alongside, and each project reports through a small SDK, giving engineers one place to see and sort production errors.',
         stack: ['NestJS', 'React', 'TypeScript', 'ClickHouse', 'PostgreSQL', 'Redis'],
         badge: 'Internal tool',
     },
     {
         title: 'Insurance Company Platform Upgrade',
         description:
-            'Upgraded an insurance company\'s .NET/React website by overhauling its CMS and integrating a new payment API, leveraging AI tooling to accelerate the upgrade, then re-architected and deployed the platform on new infrastructure for improved reliability, security, and performance.',
+            'Upgraded an insurance company\'s .NET/React website: rebuilt its CMS and added a new payment API, using AI tools to speed up the work, then redesigned the setup and moved it to new servers to make it more reliable, secure, and fast.',
         stack: ['.NET', 'React', 'Docker', 'Nginx', 'Linux', 'Jenkins', 'Ansible'],
         badge: 'Client work',
     },
     {
         title: 'TM Agency — Credit & Benefits Platform',
         description:
-            'Developed the backend and backoffice dashboard for a platform managing credit allocation to beneficiaries through enterprise conventions. Beneficiaries can spend allocated credits on physical goods or services via a mobile app, while the backoffice provides tools for managing enterprises, conventions, beneficiaries, and transaction tracking.',
+            'Built the backend and admin dashboard for a platform where companies give credit to their employees through agreements. Employees spend the credit on goods or services in a mobile app, and the dashboard manages companies, agreements, employees, and transactions.',
         stack: ['Laravel', 'PostgreSQL'],
         badge: 'Client work',
     },
     {
         title: 'QR Gift Management System',
         description:
-            'Developed a QR-based gift management system allowing seamless generation, distribution, and redemption of gifts via QR codes. Includes an admin dashboard for managing gift campaigns, tracking redemptions, and overseeing distribution operations.',
+            'Built a system to create, hand out, and redeem gifts with QR codes, plus an admin dashboard to run gift campaigns and track redemptions.',
         stack: ['Laravel', 'MySQL'],
         badge: 'Client work',
     },
     {
         title: 'Corporate Portal & Digital Academy — Deployment & DevOps',
         description:
-            'Led deployment and DevOps for two platforms, a corporate portal and a digital academy, architecting their infrastructure around firewalls and reverse proxies. Automated package installation and application deployment with shell scripts for consistent, repeatable releases.',
+            'Led deployment and DevOps for two platforms, a corporate portal and a digital academy, setting up their servers behind firewalls and reverse proxies. Wrote shell scripts that install packages and deploy the apps, so every release runs the same way.',
         stack: ['Linux', 'Docker', 'Nginx', 'Bash'],
         badge: 'Client work',
     },
     {
         title: 'Quality Control Dashboard',
         description:
-            'Full-stack Laravel application for an industrial quality control system built with multitenancy support, Redis caching, and designed for horizontal scaling with multiple app instances.',
+            'Full-stack Laravel app for industrial quality control. Serves several client companies from one install, caches with Redis, and runs on multiple app servers to handle more load.',
         stack: ['Laravel', 'Nginx', 'SQL Server', 'Redis', 'Docker'],
         badge: 'Client work',
     },
     {
         title: 'Loan Transactions & Backoffice API',
         description:
-            'Developed a comprehensive API to handle daily online transactions and backoffice management operations. Supports secure transaction processing, user authentication, role-based access control, and seamless integration with front-end applications and third-party services.',
+            'Built an API for daily online loan transactions and back-office work. Handles secure payments, user login, and role-based permissions, and connects to the front-end apps and outside services.',
         stack: ['Laravel', 'Nginx', 'SQL Server', 'Docker', 'Redis', 'REST API'],
         badge: 'Client work',
     },
     {
         title: 'QHSE Management System',
         description:
-            'Developed a RESTful API for a QHSE system enabling users to submit hazard reports via a mobile app, with an admin web interface for hazard management, monitoring, and reporting. Supports secure data handling, user authentication, and role-based access control.',
+            'Built a REST API for a workplace safety (QHSE) system: staff report hazards from a mobile app, and admins track and follow up on them from a web dashboard. Includes user login and role-based permissions.',
         stack: ['Laravel', 'Nginx', 'Linux', 'SQL Server', 'REST API'],
         badge: 'Client work',
     },
     {
         title: 'Clinic Meal Ticketing System',
         description:
-            'Developed a system for clinic employees to scan QR codes and print meal tickets at self-service terminals. Included an admin dashboard for managing ticket records, generating usage statistics, and overseeing meal distribution operations.',
+            'Built a system where clinic staff scan a QR code at a self-service terminal to print a meal ticket, plus an admin dashboard for ticket records and usage stats.',
         stack: ['Laravel', 'MySQL', 'Node.js'],
         badge: 'Client work',
     },
     {
         title: 'Student Medical Records Management System',
         description:
-            'Continued development and enhancement of an existing full-stack application managing student medical files and records. Improved the secure admin dashboard with features for better data management, user role control, and compliance with privacy standards.',
+            'Continued work on an existing app that manages student medical records. Added features to the admin dashboard for managing records, user roles, and privacy rules.',
         stack: ['Laravel', 'MySQL'],
         badge: 'Client work',
     },
     {
         title: 'Natural Beauty Products E-commerce',
         description:
-            'Developed the full-stack customer website and admin dashboard for a natural beauty products brand, managing product listings and inventory. Delivered a responsive, SEO-friendly platform to enhance user experience and streamline business operations.',
+            'Built the customer website and admin dashboard for a natural beauty brand, covering product listings and stock. Works well on mobile and is easy to find in search engines.',
         stack: ['Laravel', 'MySQL'],
         badge: 'Freelance',
     },
     {
         title: 'Bio Groupe Website & Backoffice System',
         description:
-            'Built a full-stack website and backoffice system for a laboratory group, providing an online platform alongside an admin dashboard for managing content, operations, and business workflows efficiently.',
+            'Built the website and admin dashboard for a laboratory group, used to manage site content and day-to-day operations.',
         stack: ['Laravel', 'MySQL'],
         badge: 'Freelance',
     },
     {
         title: 'Future Power Store Website & Backoffice',
         description:
-            'Developed a full-stack e-commerce website and backoffice system for an electrical equipment distributor. The platform enables online product browsing and purchase, complemented by an admin dashboard for inventory and order management.',
+            'Built an online store and admin dashboard for an electrical equipment distributor. Customers browse and buy products; staff manage stock and orders.',
         stack: ['Laravel', 'MySQL'],
         badge: 'Freelance',
     },
     {
         title: 'Felhanout — Restaurant Deals Platform',
         description:
-            'Developed the backend for B2B and B2C restaurant deal applications. The B2B side equips restaurant owners with tools to manage discounts, launch loyalty programs, and create group-buying offers. The customer-facing app offers discovery of restaurants, exclusive deals, and seamless ordering.',
+            'Built the backend for two restaurant deal apps. Restaurant owners use one to manage discounts, loyalty programs, and group offers; customers use the other to find restaurants, get deals, and order.',
         stack: ['Laravel', 'MySQL', 'REST API'],
         badge: 'Client work',
     },
     {
         title: 'Sihaclub — Fitness & Wellness Platform',
         description:
-            'Developed the backend for a web-based fitness platform serving clients and administrators. Offers personalised workout and nutrition programs across weight gain, weight loss, and maintenance categories. Backoffice enables management of user profiles, dietary plans, and program categories.',
+            'Built the backend for a fitness website offering personal workout and nutrition programs for gaining, losing, or keeping weight. Admins manage users, diet plans, and programs.',
         stack: ['Laravel', 'MySQL', 'Linux', 'REST API'],
         badge: 'Freelance',
     },
     {
         title: 'Jexury — Online Jewelry Platform',
         description:
-            'Developed the backend for an online jewelry sales platform supporting both customers and administrators. The customer app allows browsing, searching, and purchasing jewelry items. The backoffice provides tools for managing product inventory, categories, orders, and promotions.',
+            'Built the backend for an online jewelry store. Customers browse, search, and buy; admins manage stock, categories, orders, and promotions.',
         stack: ['Laravel', 'MySQL', 'Linux', 'REST API'],
         badge: 'Freelance',
     },
     {
         title: 'Numisky — Algeria Tourism Platform',
         description:
-            'Developed the client-side of a web-based tourism platform focused on Algeria, enabling users to explore local destinations, discover attractions, and access travel information seamlessly.',
+            'Built the front end of a tourism website for Algeria, where visitors explore destinations, attractions, and travel information.',
         stack: ['Laravel', 'MySQL', 'Linux'],
         badge: 'Freelance',
     },
