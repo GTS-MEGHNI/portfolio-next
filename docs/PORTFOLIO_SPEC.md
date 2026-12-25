@@ -4,7 +4,7 @@
 - **Framework:** Next.js 16, App Router
 - **Language:** TypeScript (strict)
 - **Styling:** Tailwind CSS v4, configured in `src/app/globals.css`
-- **Font:** Archivo (variable), through `next/font/google`
+- **Fonts:** Archivo, and Noto Kufi Arabic on the Arabic page, through `next/font/google`
 - **Package manager:** Bun
 
 ## Content rules
@@ -19,20 +19,38 @@
 ```
 src/
 ├── app/
-│   ├── layout.tsx                    # Metadata, font, JSON-LD
-│   ├── page.tsx                      # Skip link and the four sections
-│   ├── globals.css                   # Colours, spacing and shared text styles
-│   ├── opengraph-image.jpg           # Sharing image, 1200x630
-│   ├── opengraph-image.alt.txt       # Its alt text
+│   ├── (en)/                         # English, at /
+│   │   ├── layout.tsx                # Root layout and metadata for this language
+│   │   ├── page.tsx
+│   │   ├── not-found.tsx
+│   │   ├── [...slug]/page.tsx        # Sends unknown addresses to not-found.tsx
+│   │   └── opengraph-image.jpg       # Sharing image, 1200x630, with its alt text beside it
+│   ├── (fr)/fr/                      # French, at /fr: same files
+│   ├── (ar)/ar/                      # Arabic, at /ar: same files
+│   ├── globals.css                   # Colours, spacing, shared text styles, Arabic rules
+│   ├── robots.ts, sitemap.ts
 │   └── api/linkedin-cover/route.tsx  # LinkedIn cover image
 ├── components/
+│   ├── site-document.tsx             # <html>, fonts and JSON-LD
+│   ├── home-page.tsx                 # Skip link and the four sections
+│   ├── not-found-page.tsx
 │   ├── sections/                     # hero, what-i-do, journey, contact
 │   └── ui/external-link.tsx          # Link that opens a new tab and says so
 └── lib/
+    ├── content.tsx                   # All the text, in the three languages
+    ├── locales.ts                    # Language names, paths, direction, hreflang
+    ├── metadata.ts                   # Page metadata for a language
     ├── constants.ts                  # SITE, COMPANY, SOCIAL
     └── utils.ts                      # cn()
 ```
 Import `SITE`, `COMPANY` and `SOCIAL` instead of repeating names, addresses and URLs.
+
+## Languages
+- English is the default, at `/`. French is at `/fr` and Arabic at `/ar`, which reads right to left.
+- Change a sentence in all three languages at once, in `src/lib/content.tsx`. TypeScript reports a missing text.
+- Visitors are not redirected by browser language. They use the links at the top of the page.
+- Use logical classes (`ms-`, `start-`) so that the layout mirrors in Arabic.
+- The CV is in English only, and the French and Arabic links say so.
 
 ## Page
 1. **Hero** (navy): navigation, full name as the only `<h1>`, role with a link to Sadeem, portrait at full height.
@@ -43,13 +61,13 @@ Import `SITE`, `COMPANY` and `SOCIAL` instead of repeating names, addresses and 
 All components are Server Components. The page is static and has no animation.
 
 ## Sharing image
-`opengraph-image.jpg` is a static file, so update it by hand when the name, role or portrait changes.
+Each language has its own static `opengraph-image.jpg`. Update all three by hand when the name, role or portrait changes.
 
 ## SEO and AEO
 - Title of 60 characters or less, description of 155 or less, and a canonical URL.
-- JSON-LD graph in `layout.tsx`: `WebSite`, `ProfilePage` and `Person`. It must match what the page says.
+- JSON-LD graph in `site-document.tsx`: `WebSite`, `ProfilePage` and `Person`. It must match what the page says.
 - The description is in the third person so that it reads correctly when quoted.
-- `sitemap.ts` lists the single page. `robots.ts` allows everything.
+- `sitemap.ts` lists the three pages and marks them as translations of each other. `robots.ts` allows everything.
 
 ## Accessibility
 - WCAG 2.1 AA: text contrast of at least 4.5:1, touch targets of at least 44px, visible focus.
@@ -107,12 +125,22 @@ services:
 server {
   listen 80;
   server_name mohamedelaminemeghni.com www.mohamedelaminemeghni.com;
-  return 301 https://$host$request_uri;
+  return 301 https://mohamedelaminemeghni.com$request_uri;
 }
 
 server {
   listen 443 ssl;
-  server_name mohamedelaminemeghni.com www.mohamedelaminemeghni.com;
+  server_name www.mohamedelaminemeghni.com;
+
+  ssl_certificate     /etc/letsencrypt/live/mohamedelaminemeghni.com/fullchain.pem;
+  ssl_certificate_key /etc/letsencrypt/live/mohamedelaminemeghni.com/privkey.pem;
+
+  return 301 https://mohamedelaminemeghni.com$request_uri;
+}
+
+server {
+  listen 443 ssl;
+  server_name mohamedelaminemeghni.com;
 
   ssl_certificate     /etc/letsencrypt/live/mohamedelaminemeghni.com/fullchain.pem;
   ssl_certificate_key /etc/letsencrypt/live/mohamedelaminemeghni.com/privkey.pem;
@@ -127,7 +155,7 @@ server {
   }
 }
 ```
-- SSL via Certbot (`certbot --nginx -d mohamedelaminemeghni.com`)
+- SSL via Certbot (one certificate for both the bare domain and `www`)
 - www redirect to non-www (matches `SITE.url`)
 
 ### `.dockerignore`

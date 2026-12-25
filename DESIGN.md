@@ -47,7 +47,7 @@ The page introduces a person, not a list of jobs. The name and the portrait carr
 - Text is white on navy and blue, and ink on pale.
 
 ## Type
-Archivo in one family. Hierarchy comes from size and weight, never from colour, capitals or labels above headings.
+Archivo in one family, with Noto Kufi Arabic on the Arabic page. Arabic text has no negative letter spacing and taller lines. Hierarchy comes from size and weight, never from colour, capitals or labels above headings.
 
 ## Layout
 - Side padding is `--spacing-gutter`, vertical section padding is `--spacing-section`.

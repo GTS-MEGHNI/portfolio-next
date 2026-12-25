@@ -17,7 +17,7 @@ The personal site of Mohamed El Amine Meghni, Technical Director at Sadeem Infor
 Technical Director at Sadeem Informatique, and nothing broader. He agrees the requirements with clients, designs the architecture and guides the team through to production.
 
 ## Constraints
-- Single static Next.js page in a container on a VPS. Conventions are in `CLAUDE.md`, details in `docs/PORTFOLIO_SPEC.md`.
+- Static Next.js pages in English, French and Arabic, in a container on a VPS. Conventions are in `CLAUDE.md`, details in `docs/PORTFOLIO_SPEC.md`.
 - Owner's decisions (2026-12-25): full name always, first person, no slogans, no job-seeking wording, no open source or internal tools on the site.
 - Never state the number of servers or an uptime figure.
 

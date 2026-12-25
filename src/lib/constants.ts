@@ -2,9 +2,6 @@ export const SITE = {
   url: 'https://mohamedelaminemeghni.com',
   name: 'Mohamed El Amine Meghni',
   role: 'Technical Director',
-  title: 'Mohamed El Amine Meghni | Technical Director at Sadeem',
-  description:
-    'Mohamed El Amine Meghni is Technical Director at Sadeem Informatique in Algiers. He leads projects from the client’s requirements to production.',
   email: 'm.megheni@sadeeminfo.com',
 } as const
 

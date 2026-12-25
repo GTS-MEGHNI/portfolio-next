@@ -1,25 +1,7 @@
-import { ExternalLink } from '@/components/ui/external-link'
-import { COMPANY } from '@/lib/constants'
+import type { SiteContent } from '@/lib/content'
 
-const RESPONSIBILITIES = [
-  {
-    title: 'I agree the requirements with the client',
-    detail:
-      'I go through the technical needs with the client before development starts, then write the specifications the developers build from.',
-  },
-  {
-    title: 'I design the architecture',
-    detail:
-      'I decide how the system is built and where it runs, so that it stays reliable and can grow with the client’s business.',
-  },
-  {
-    title: 'I guide the team through to production',
-    detail:
-      'I help the developers with technical decisions, review their code, and have mentored more than five juniors. I also set up the servers and automate how new versions go live.',
-  },
-] as const
-
-export function WhatIDo() {
+export function WhatIDo({ content }: { content: SiteContent }) {
+  const { heading, intro, responsibilities } = content.whatIDo
   return (
     <section
       id="role"
@@ -28,18 +10,14 @@ export function WhatIDo() {
     >
       <div className="flex min-w-0 flex-[1_1_300px] flex-col gap-6">
         <h2 id="role-heading" className="section-heading">
-          What I do
+          {heading}
         </h2>
         <p className="max-w-[420px] text-xl leading-normal">
-          I lead the technical side of projects at{' '}
-          <ExternalLink href={COMPANY.url} className="whitespace-nowrap">
-            {COMPANY.name}
-          </ExternalLink>
-          , which builds websites, mobile apps and business software for companies and startups in Algeria.
+          {intro}
         </p>
       </div>
       <div className="flex min-w-[min(100%,300px)] flex-[1.9_1_420px] flex-col gap-[clamp(44px,5vw,76px)]">
-        {RESPONSIBILITIES.map(({ title, detail }) => (
+        {responsibilities.map(({ title, detail }) => (
           <div key={title} className="flex flex-col gap-3.5">
             <h3 className="text-balance text-[clamp(28px,3.3vw,48px)] font-[750] leading-[1.08] tracking-[-0.025em]">
               {title}

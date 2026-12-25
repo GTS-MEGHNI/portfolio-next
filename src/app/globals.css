@@ -67,6 +67,30 @@ body {
   }
 }
 
+/* Arabic letters join, so negative tracking breaks them, and their marks need taller lines. */
+:lang(ar) body {
+  /* Kufi goes first: Archivo's Arial fallback has Arabic letters and would be used instead. */
+  font-family: var(--font-kufi), var(--font-archivo), Tahoma, sans-serif;
+  line-height: 1.9;
+}
+
+:lang(ar) body * {
+  letter-spacing: 0;
+}
+
+:lang(ar) h1 {
+  font-size: clamp(52px, 8.2vw, 146px);
+  line-height: 1.25;
+}
+
+:lang(ar) :is(h2, h3) {
+  line-height: 1.4;
+}
+
+:lang(ar) p {
+  line-height: 1.8;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
