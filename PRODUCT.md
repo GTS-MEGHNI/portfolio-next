@@ -22,7 +22,7 @@ Technical Director at Sadeem Informatique, and nothing broader. He agrees the re
 - Never state the number of servers or an uptime figure.
 
 ## Evidence on hand
-From the CV: USTHB and a master's in artificial intelligence, research at CERIST, three freelance platforms (2020 to 2022), a contract at Felhanout (end of 2023), Sadeem since April 2024, more than five juniors mentored. Do not invent testimonials, clients or figures.
+From the CV: USTHB and a master's in artificial intelligence, research at CERIST, three freelance platforms (2019 to 2023), a contract at Felhanout (end of 2023), Sadeem since April 2024, more than five juniors mentored. Do not invent testimonials, clients or figures.
 
 ## Accessibility
 WCAG 2.1 AA.

@@ -88,7 +88,7 @@ export const CONTENT: Record<Locale, SiteContent> = {
         'I studied computer science at Houari Boumediene University in Algiers, then stayed for a master’s in artificial intelligence. My research, at the CERIST research center, used deep learning to predict how often scientific articles would be cited.',
       freelance: (
       <>
-        From 2020 to 2022 I also worked as a freelancer, leading the backend of three platforms. One of them, <ExternalLink locale="en" href="https://sihaclub.com/">Sihaclub</ExternalLink>, offers personalized nutrition programs and grew past a thousand users. The other two were Jexury, an online jewelry store, and Numisky, a tourism site for Algeria. At the end of 2023 I took a short contract at Felhanout, where I led the backend and guided its developers.
+        From 2019 to 2023 I also worked as a freelancer, leading the backend of three platforms. One of them, <ExternalLink locale="en" href="https://sihaclub.com/">Sihaclub</ExternalLink>, offers personalized nutrition programs and grew past a thousand users. The other two were Jexury, an online jewelry store, and Numisky, a tourism site for Algeria. At the end of 2023 I took a short contract at Felhanout, where I led the backend and guided its developers.
       </>
     ),
       sadeem:
@@ -161,7 +161,7 @@ export const CONTENT: Record<Locale, SiteContent> = {
         'J\'ai étudié l\'informatique à l\'université Houari Boumediene d\'Alger, puis j\'y ai fait un master en intelligence artificielle. Mes recherches, au centre de recherche CERIST, utilisaient l\'apprentissage profond pour prédire combien de fois un article scientifique serait cité.',
       freelance: (
       <>
-        De 2020 à 2022, j&apos;ai aussi travaillé en freelance et dirigé le développement backend (la partie serveur) de trois plateformes. L&apos;une d&apos;elles, <ExternalLink locale="fr" href="https://sihaclub.com/">Sihaclub</ExternalLink>, propose des programmes de nutrition personnalisés et a dépassé les mille utilisateurs. Les deux autres étaient Jexury, une bijouterie en ligne, et Numisky, un site de tourisme sur l&apos;Algérie. Fin 2023, j&apos;ai eu un contrat court chez Felhanout, où j&apos;ai dirigé le backend et guidé les développeurs.
+        De 2019 à 2023, j&apos;ai aussi travaillé en freelance et dirigé le développement backend (la partie serveur) de trois plateformes. L&apos;une d&apos;elles, <ExternalLink locale="fr" href="https://sihaclub.com/">Sihaclub</ExternalLink>, propose des programmes de nutrition personnalisés et a dépassé les mille utilisateurs. Les deux autres étaient Jexury, une bijouterie en ligne, et Numisky, un site de tourisme sur l&apos;Algérie. Fin 2023, j&apos;ai eu un contrat court chez Felhanout, où j&apos;ai dirigé le backend et guidé les développeurs.
       </>
     ),
       sadeem:
@@ -234,7 +234,7 @@ export const CONTENT: Record<Locale, SiteContent> = {
         'درست الإعلام الآلي في جامعة هواري بومدين بالجزائر العاصمة، ثم تابعت فيها دراسة الماستر في الذكاء الاصطناعي. وفي مركز البحث CERIST، استخدمت في بحثي التعلّم العميق للتنبؤ بعدد المرات التي سيُستشهد فيها بالمقالات العلمية.',
       freelance: (
       <>
-        من 2020 إلى 2022، عملت أيضًا بشكل مستقل، وقدت تطوير الواجهة الخلفية (الجزء الذي يعمل على الخادم) لثلاث منصّات. إحداها <ExternalLink locale="ar" href="https://sihaclub.com/">Sihaclub</ExternalLink>، التي تقدّم برامج تغذية مخصّصة وتجاوز عدد مستخدميها الألف. أما الأخريان فهما Jexury، وهو متجر مجوهرات على الإنترنت، وNumisky، وهو موقع للسياحة في الجزائر. وفي نهاية 2023، عملت بعقد قصير في Felhanout، حيث قدت تطوير الواجهة الخلفية ووجّهت المطوّرين.
+        من 2019 إلى 2023، عملت أيضًا بشكل مستقل، وقدت تطوير الواجهة الخلفية (الجزء الذي يعمل على الخادم) لثلاث منصّات. إحداها <ExternalLink locale="ar" href="https://sihaclub.com/">Sihaclub</ExternalLink>، التي تقدّم برامج تغذية مخصّصة وتجاوز عدد مستخدميها الألف. أما الأخريان فهما Jexury، وهو متجر مجوهرات على الإنترنت، وNumisky، وهو موقع للسياحة في الجزائر. وفي نهاية 2023، عملت بعقد قصير في Felhanout، حيث قدت تطوير الواجهة الخلفية ووجّهت المطوّرين.
       </>
     ),
       sadeem:
