@@ -42,9 +42,8 @@ npm run typecheck # TypeScript check (no emit)
 ```text
 src/
   app/                 # App Router pages, metadata routes, global styles
-  components/sections/ # Portfolio sections (Hero, About, Skills, etc.)
+  components/sections/ # Page sections (hero, what I do, journey, contact)
   components/ui/       # Shared UI components
-  data/                # Content data (projects, experience, skills)
   lib/                 # Constants and utility helpers
 public/                # Static assets (images, resume)
 docs/                  # Product/spec documentation

@@ -1,77 +1,72 @@
 import type { Metadata } from 'next'
-import { Barlow, Barlow_Condensed, Martian_Mono } from 'next/font/google'
+import { Archivo } from 'next/font/google'
 import './globals.css'
-import { SITE, SOCIAL } from '@/lib/constants'
+import { COMPANY, SITE, SOCIAL } from '@/lib/constants'
 
-const barlow = Barlow({
+const archivo = Archivo({
   subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-barlow',
+  variable: '--font-archivo',
   display: 'swap',
 })
 
-const barlowCondensed = Barlow_Condensed({
-  subsets: ['latin'],
-  weight: ['600', '700'],
-  variable: '--font-barlow-condensed',
-  display: 'swap',
-})
+const personId = `${SITE.url}/#person`
 
-const martian = Martian_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-  variable: '--font-martian',
-  display: 'swap',
-  // Readings only, never the LCP text: load it without competing with the preloads.
-  preload: false,
-})
-
-const personSchema = {
+const profileSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: SITE.name,
-  jobTitle: 'Chief Technology Officer',
-  worksFor: { '@type': 'Organization', name: 'Sadeem Informatique' },
-  description:
-    'Engineering manager with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique.',
-  url: SITE.url,
-  email: SITE.email,
-  sameAs: [SOCIAL.linkedin, SOCIAL.github],
-  knowsAbout: [
-    'Laravel',
-    'REST API',
-    'DevOps',
-    'Docker',
-    'CI/CD',
-    'Solution Architecture',
-    'Linux',
-    'PostgreSQL',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
+      url: SITE.url,
+      name: SITE.name,
+      inLanguage: 'en',
+    },
+    {
+      '@type': 'ProfilePage',
+      '@id': `${SITE.url}/#profile`,
+      url: SITE.url,
+      name: SITE.title,
+      inLanguage: 'en',
+      isPartOf: { '@id': `${SITE.url}/#website` },
+      mainEntity: { '@id': personId },
+    },
+    {
+      '@type': 'Person',
+      '@id': personId,
+      name: SITE.name,
+      jobTitle: SITE.role,
+      worksFor: { '@type': 'Organization', name: COMPANY.name, url: COMPANY.url },
+      alumniOf: {
+        '@type': 'CollegeOrUniversity',
+        name: 'University of Science and Technology Houari Boumediene (USTHB)',
+      },
+      description: SITE.description,
+      url: SITE.url,
+      image: `${SITE.url}/portrait.webp`,
+      email: SITE.email,
+      sameAs: [SOCIAL.linkedin],
+      knowsAbout: ['Software architecture', 'Technical specifications', 'Technical leadership', 'Backend development', 'CI/CD', 'Linux servers'],
+      knowsLanguage: ['Arabic', 'French', 'English'],
+      homeLocation: { '@type': 'Place', name: 'Algiers, Algeria' },
+    },
   ],
-  availableLanguage: ['Arabic', 'French', 'English'],
-  homeLocation: { '@type': 'Place', name: 'Algiers, Algeria' },
 }
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: SITE.title,
   description: SITE.description,
-  keywords: [
-    'CTO',
-    'Chief Technology Officer',
-    'Engineering Manager',
-    'Senior Backend Engineer',
-    'Laravel',
-    'DevOps',
-    'Solution Architecture',
-    'Remote Backend Engineer',
-    'Algeria',
-  ],
   authors: [{ name: SITE.name }],
+  alternates: { canonical: '/' },
   openGraph: {
     type: 'profile',
     title: SITE.title,
     description: SITE.description,
     url: SITE.url,
+    siteName: SITE.name,
+    locale: 'en_US',
+    firstName: 'Mohamed El Amine',
+    lastName: 'Meghni',
   },
   twitter: {
     card: 'summary_large_image',
@@ -80,14 +75,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${barlow.variable} ${barlowCondensed.variable} ${martian.variable}`}
-    >
+    <html lang="en" className={archivo.variable}>
       <head>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }}
         />
       </head>
       <body className="antialiased">{children}</body>

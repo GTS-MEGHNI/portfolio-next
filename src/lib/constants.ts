@@ -1,14 +1,19 @@
 export const SITE = {
   url: 'https://mohamedelaminemeghni.com',
   name: 'Mohamed El Amine Meghni',
-  title: 'Mohamed El Amine Meghni | Engineering Manager',
-  description: 'Engineering manager with 5+ years in backend, platform and DevOps. CTO at Sadeem Informatique, leading architecture, development, integration and DevOps. Open to full-time remote roles worldwide.',
-  email: 'meghni.mohamed.el.amine@gmail.com',
-  phone: '+213 549 136 722',
+  role: 'Technical Director',
+  title: 'Mohamed El Amine Meghni | Technical Director at Sadeem',
+  description:
+    'Mohamed El Amine Meghni is Technical Director at Sadeem Informatique in Algiers. He leads projects from the client’s requirements to production.',
+  email: 'm.megheni@sadeeminfo.com',
+} as const
+
+export const COMPANY = {
+  name: 'Sadeem Informatique',
+  url: 'https://sadeeminfo.com/',
 } as const
 
 export const SOCIAL = {
   linkedin: 'https://www.linkedin.com/in/mohamed-el-amine-meghni-1684a41a3/',
-  github: 'https://github.com/GTS-MEGHNI',
   resume: '/resume.pdf',
 } as const

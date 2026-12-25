@@ -84,5 +84,5 @@ Full technical spec in `docs/PORTFOLIO_SPEC.md`. Read it before making any chang
 
 ## Owner
 
-Mohamed El Amine Meghni — Engineering Manager (CTO @ Sadeem Informatique)  
+Mohamed El Amine Meghni — Technical Director at Sadeem Informatique  
 Resume: `/resume.pdf` | `/resume.html`
