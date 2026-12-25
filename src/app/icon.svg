@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <polygon
-          points="50,2 93.3,26 93.3,74 50,98 6.7,74 6.7,26"
-          fill="#1a5fa8"
-  />
-  <text
-          x="50" y="68"
-          text-anchor="middle"
-          font-family="monospace"
-          font-size="52"
-          font-weight="500"
-          fill="#e2e8f0"
-  >M</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="#0a2a5e"/><path fill="#fff" transform="translate(19.00 77.89) scale(0.08118)" d="M0 0V-687H261L345 -381Q349 -365 356 -337Q363 -310 370 -280Q377 -250 382 -226H390Q394 -245 400 -272Q406 -298 413 -328Q420 -357 426 -382L510 -687H764V0H590V-293Q590 -336 590 -380Q591 -424 592 -460Q593 -496 593 -512H585Q583 -497 576 -469Q569 -440 562 -410Q555 -379 548 -357L448 0H304L203 -357Q198 -377 191 -405Q184 -433 178 -462Q171 -491 167 -511H159Q160 -485 161 -448Q162 -410 162 -369Q163 -329 163 -293V0Z"/></svg>
