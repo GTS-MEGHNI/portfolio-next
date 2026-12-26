@@ -61,10 +61,15 @@ export const CONTENT: Record<Locale, SiteContent> = {
       heading: 'What I do',
       intro: (
       <>
-        I lead the technical side of projects at <ExternalLink locale="en" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, which builds websites, mobile apps and business software for companies and startups in Algeria.
+        I am responsible for everything technical at <ExternalLink locale="en" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, which builds websites, mobile apps and business software for companies and startups in Algeria.
       </>
     ),
       responsibilities: [
+        {
+          title: 'I lead the technical department',
+          detail:
+            'I answer for the architecture, development, integration and servers across Sadeem’s projects.',
+        },
         {
           title: 'I agree the requirements with the client',
           detail:
@@ -76,9 +81,14 @@ export const CONTENT: Record<Locale, SiteContent> = {
             'I decide how the system is built and where it runs, so that it stays reliable and can grow with the client’s business.',
         },
         {
-          title: 'I guide the team through to production',
+          title: 'I help the team progress',
           detail:
-            'I help the developers with technical decisions, review their code, and have mentored more than five juniors. I also set up the servers and automate how new versions go live.',
+            'I guide the developers in their technical decisions and have mentored more than five juniors.',
+        },
+        {
+          title: 'I am responsible for production',
+          detail:
+            'I set how the servers are run and how new versions go live.',
         },
       ],
     },
@@ -92,7 +102,7 @@ export const CONTENT: Record<Locale, SiteContent> = {
       </>
     ),
       sadeem:
-        'I joined Sadeem in April 2024 to work on full‑stack projects. As they grew, I took on the architecture, then the production servers. Today I am the Technical Director, responsible for everything technical.',
+        'I joined Sadeem in April 2024 as a full‑stack developer. I then moved to the backend, where I designed the databases, the architecture and the APIs, with their documentation. Next I took on DevOps: the production servers, deployments and monitoring. Today I am the Technical Director, responsible for everything technical.',
     },
     contact: {
       heading: 'Contact',
@@ -134,10 +144,15 @@ export const CONTENT: Record<Locale, SiteContent> = {
       heading: 'Mon rôle',
       intro: (
       <>
-        Je dirige la partie technique des projets chez <ExternalLink locale="fr" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, qui crée des sites web, des applications mobiles et des logiciels de gestion pour les entreprises et les startups en Algérie.
+        Je suis responsable de toute la partie technique chez <ExternalLink locale="fr" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, qui crée des sites web, des applications mobiles et des logiciels de gestion pour les entreprises et les startups en Algérie.
       </>
     ),
       responsibilities: [
+        {
+          title: 'Je dirige le département technique',
+          detail:
+            'Je réponds de l\'architecture, du développement, de l\'intégration et des serveurs pour l\'ensemble des projets de Sadeem.',
+        },
         {
           title: 'Je définis les besoins avec le client',
           detail:
@@ -149,9 +164,14 @@ export const CONTENT: Record<Locale, SiteContent> = {
             'Je décide comment le système est construit et où il est hébergé, pour qu\'il reste fiable et puisse grandir avec l\'activité du client.',
         },
         {
-          title: 'J\'accompagne l\'équipe jusqu\'à la mise en ligne',
+          title: 'Je fais progresser l\'équipe',
           detail:
-            'J\'aide les développeurs dans leurs choix techniques, je relis leur code et j\'ai encadré plus de cinq débutants. Je configure aussi les serveurs et j\'automatise la mise en ligne des nouvelles versions.',
+            'J\'accompagne les développeurs dans leurs choix techniques et j\'ai encadré plus de cinq débutants.',
+        },
+        {
+          title: 'Je suis responsable de la production',
+          detail:
+            'Je définis la façon dont les serveurs sont gérés et dont les nouvelles versions sont mises en ligne.',
         },
       ],
     },
@@ -165,7 +185,7 @@ export const CONTENT: Record<Locale, SiteContent> = {
       </>
     ),
       sadeem:
-        'J\'ai rejoint Sadeem en avril 2024 pour développer des projets complets, de l\'interface au serveur. Quand ils ont grandi, j\'ai pris en charge l\'architecture, puis les serveurs de production. Aujourd\'hui, je suis Directeur technique, responsable de toute la partie technique.',
+        'J\'ai rejoint Sadeem en avril 2024 comme développeur full‑stack. Je suis ensuite passé au backend, où j\'ai conçu les bases de données, l\'architecture et les API, avec leur documentation. Puis j\'ai pris en charge le DevOps : les serveurs de production, les déploiements et la surveillance. Aujourd\'hui, je suis Directeur technique, responsable de toute la partie technique.',
     },
     contact: {
       heading: 'Contact',
@@ -207,10 +227,15 @@ export const CONTENT: Record<Locale, SiteContent> = {
       heading: 'ما أقوم به',
       intro: (
       <>
-        أتولى قيادة الجانب التقني للمشاريع في <ExternalLink locale="ar" href={COMPANY.url} className="whitespace-nowrap">سديم للمعلوماتية</ExternalLink>، وهي شركة تطوّر مواقع الويب وتطبيقات الهاتف وبرامج التسيير للمؤسسات والشركات الناشئة في الجزائر.
+        أنا المسؤول عن كل ما هو تقني في <ExternalLink locale="ar" href={COMPANY.url} className="whitespace-nowrap">سديم للمعلوماتية</ExternalLink>، وهي شركة تطوّر مواقع الويب وتطبيقات الهاتف وبرامج التسيير للمؤسسات والشركات الناشئة في الجزائر.
       </>
     ),
       responsibilities: [
+        {
+          title: 'أقود القسم التقني',
+          detail:
+            'أتولّى مسؤولية البنية التقنية والتطوير والتكامل والخوادم في مشاريع سديم.',
+        },
         {
           title: 'أحدّد المتطلبات مع العميل',
           detail:
@@ -222,9 +247,14 @@ export const CONTENT: Record<Locale, SiteContent> = {
             'أقرّر كيف يُبنى النظام وأين يُستضاف، ليبقى موثوقًا وقادرًا على النمو مع نشاط العميل.',
         },
         {
-          title: 'أرافق الفريق حتى الإطلاق',
+          title: 'أساعد الفريق على التطوّر',
           detail:
-            'أساعد المطوّرين في قراراتهم التقنية وأراجع شيفرتهم البرمجية، وقد أشرفت على تأطير أكثر من خمسة مطوّرين مبتدئين. كما أُعِدّ الخوادم وأجعل نشر الإصدارات الجديدة آليًا.',
+            'أوجّه المطوّرين في قراراتهم التقنية، وقد أشرفت على تأطير أكثر من خمسة مطوّرين مبتدئين.',
+        },
+        {
+          title: 'أتولّى مسؤولية بيئة الإنتاج',
+          detail:
+            'أحدّد طريقة إدارة الخوادم وطريقة نشر الإصدارات الجديدة.',
         },
       ],
     },
@@ -238,7 +268,7 @@ export const CONTENT: Record<Locale, SiteContent> = {
       </>
     ),
       sadeem:
-        'انضممت إلى سديم في أبريل 2024 للعمل على مشاريع كاملة، من الواجهة إلى الخادم. ومع نموّها، تولّيت البنية التقنية، ثم خوادم الإنتاج. واليوم أنا المدير التقني، والمسؤول عن كل ما هو تقني.',
+        'انضممت إلى سديم في أبريل 2024 مطوّرًا للواجهة والخادم معًا. ثم انتقلت إلى الواجهة الخلفية، فصمّمت قواعد البيانات والبنية التقنية وواجهات API مع توثيقها. بعدها تولّيت DevOps: خوادم الإنتاج ونشر الإصدارات والمراقبة. واليوم أنا المدير التقني، والمسؤول عن كل ما هو تقني.',
     },
     contact: {
       heading: 'التواصل',

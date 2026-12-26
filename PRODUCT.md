@@ -14,7 +14,7 @@ web
 The personal site of Mohamed El Amine Meghni, Technical Director at Sadeem Informatique in Algiers. It should show who he is and build his reputation. It is not a job application.
 
 ## Positioning
-Technical Director at Sadeem Informatique, and nothing broader. He agrees the requirements with clients, designs the architecture and guides the team through to production.
+Technical Director at Sadeem Informatique, and nothing broader. He leads the technical department: he agrees the requirements with clients, designs the architecture, guides the team and is responsible for production.
 
 ## Constraints
 - Static Next.js pages in English, French and Arabic, in a container on a VPS. Conventions are in `CLAUDE.md`, details in `docs/PORTFOLIO_SPEC.md`.

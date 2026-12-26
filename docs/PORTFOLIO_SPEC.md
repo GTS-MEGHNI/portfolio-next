@@ -54,7 +54,7 @@ Import `SITE`, `COMPANY` and `SOCIAL` instead of repeating names, addresses and 
 
 ## Page
 1. **Hero** (navy): navigation, full name as the only `<h1>`, role with a link to Sadeem, portrait at full height.
-2. **What I do** (pale): what Sadeem builds, then three responsibilities.
+2. **What I do** (pale): what Sadeem builds, then five responsibilities: the technical department, requirements, architecture, the team, production.
 3. **My journey** (blue): two short passages, then the Sadeem years in large text. Not a table of dates.
 4. **Contact** (navy): what to write about, the email, the CV and LinkedIn.
 
