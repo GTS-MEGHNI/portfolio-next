@@ -5,6 +5,8 @@ export const LOCALES = ['en', 'fr', 'ar'] as const
 export type Locale = (typeof LOCALES)[number]
 
 interface LocaleInfo {
+  /** Short name shown in the language switcher. */
+  code: string
   /** The language's name in that language. */
   label: string
   path: string
@@ -13,9 +15,9 @@ interface LocaleInfo {
 }
 
 export const LOCALE_INFO: Record<Locale, LocaleInfo> = {
-  en: { label: 'English', path: '/', dir: 'ltr', openGraph: 'en_US' },
-  fr: { label: 'Français', path: '/fr', dir: 'ltr', openGraph: 'fr_FR' },
-  ar: { label: 'العربية', path: '/ar', dir: 'rtl', openGraph: 'ar_DZ' },
+  en: { code: 'En', label: 'English', path: '/', dir: 'ltr', openGraph: 'en_US' },
+  fr: { code: 'Fr', label: 'Français', path: '/fr', dir: 'ltr', openGraph: 'fr_FR' },
+  ar: { code: 'Ar', label: 'العربية', path: '/ar', dir: 'rtl', openGraph: 'ar_DZ' },
 }
 
 export function localeUrl(locale: Locale): string {
