@@ -30,7 +30,7 @@ html {
 }
 
 body {
-  background: var(--pale);
+  background: #fff;
   color: var(--ink);
   font-family: var(--font-archivo), Arial, sans-serif;
   font-size: 1.125rem;
@@ -79,7 +79,7 @@ body {
 }
 
 :lang(ar) h1 {
-  font-size: clamp(52px, 8.2vw, 146px);
+  font-size: clamp(44px, 6vw, 116px);
   line-height: 1.25;
 }
 

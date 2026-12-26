@@ -53,9 +53,9 @@ Import `SITE`, `COMPANY` and `SOCIAL` instead of repeating names, addresses and 
 - The CV is in English only, and the French and Arabic links say so.
 
 ## Page
-1. **Hero** (navy): navigation, full name as the only `<h1>`, role with a link to Sadeem, portrait at full height.
-2. **What I do** (pale): what Sadeem builds, then five responsibilities: the technical department, requirements, architecture, the team, production.
-3. **My journey** (blue): two short passages, then the Sadeem years in large text. Not a table of dates.
+1. **Hero** (navy): navigation, a greeting, full name as the only `<h1>`, role with a link to Sadeem and one sentence on what I do, a button to the contact section, a link to download the CV, portrait at full height. Text and portrait each take half the width from 768px, and stack below that.
+2. **What I do** (white): what Sadeem builds, then a grid of six cells: a contact prompt and five responsibilities: the technical department, requirements, architecture, the team, production.
+3. **My journey** (white, like the section above): a story in four chapters of two or three short paragraphs, each title leading to the next: research, first clients, joining Sadeem, today. Not a table of dates.
 4. **Contact** (navy): what to write about, the email, the CV and LinkedIn.
 
 All components are Server Components. The page is static and has no animation.

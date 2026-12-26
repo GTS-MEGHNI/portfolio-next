@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { ExternalLink } from '@/components/ui/external-link'
 import { COMPANY } from '@/lib/constants'
 import type { Locale } from '@/lib/locales'
@@ -15,17 +16,27 @@ export interface SiteContent {
   navLabel: string
   languagesLabel: string
   portraitAlt: string
+  /** Said just before the name in the hero. */
+  greeting: string
   intro: React.ReactNode
+  contactCta: string
   whatIDo: {
     heading: string
     intro: React.ReactNode
     responsibilities: readonly { title: string; detail: string }[]
+    /** Fills the last cell of the grid, above the contact button. */
+    prompt: string
+    promptDetail: string
   }
   journey: {
     heading: string
-    studies: string
-    freelance: React.ReactNode
-    sadeem: string
+    /** Told in order. */
+    chapters: readonly {
+      period: string
+      title: string
+      /** One entry for each paragraph. */
+      text: readonly React.ReactNode[]
+    }[]
   }
   contact: {
     heading: string
@@ -47,16 +58,18 @@ export const CONTENT: Record<Locale, SiteContent> = {
     role: 'Technical Director',
     title: 'Mohamed El Amine Meghni | Technical Director at Sadeem',
     description:
-      'Mohamed El Amine Meghni is Technical Director at Sadeem Informatique in Algiers. He leads projects from the client’s requirements to production.',
+      'Mohamed El Amine Meghni is Technical Director at Sadeem Informatique in Algiers, responsible for client projects and all the company’s technical needs.',
     skipLink: 'Skip to main content',
     navLabel: 'Main navigation',
     languagesLabel: 'Languages',
     portraitAlt: 'Portrait of Mohamed El Amine Meghni',
     intro: (
       <>
-        Technical Director at <ExternalLink locale="en" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, Algiers.
+        Technical Director at <ExternalLink locale="en" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, Algiers. I am responsible for all the company’s technical needs: client projects, internal systems, servers and the development team.
       </>
     ),
+    greeting: 'Hello, I’m',
+    contactCta: 'Contact me',
     whatIDo: {
       heading: 'What I do',
       intro: (
@@ -91,22 +104,50 @@ export const CONTENT: Record<Locale, SiteContent> = {
             'I set how the servers are run and how new versions go live.',
         },
       ],
+      prompt: 'Want to talk tech?',
+      promptDetail: 'A project, a question, an idea or anything else related to tech: write to me.',
     },
     journey: {
       heading: 'My journey',
-      studies:
-        'I studied computer science at Houari Boumediene University in Algiers, then stayed for a master’s in artificial intelligence. My research, at the CERIST research center, used deep learning to predict how often scientific articles would be cited.',
-      freelance: (
-      <>
-        From 2019 to 2023 I also worked as a freelancer, leading the backend of three platforms. One of them, <ExternalLink locale="en" href="https://sihaclub.com/">Sihaclub</ExternalLink>, offers personalized nutrition programs and grew past a thousand users. The other two were Jexury, an online jewelry store, and Numisky, a tourism site for Algeria. At the end of 2023 I took a short contract at Felhanout, where I led the backend and guided its developers.
-      </>
-    ),
-      sadeem:
-        'I joined Sadeem in April 2024 as a full‑stack developer. I then moved to the backend, where I designed the databases, the architecture and the APIs, with their documentation. Next I took on DevOps: the production servers, deployments and monitoring. Today I am the Technical Director, responsible for everything technical.',
+      chapters: [
+        {
+          period: 'University',
+          title: 'It started with research',
+          text: [
+            'I studied computer science at Houari Boumediene University in Algiers, then stayed for a master’s in artificial intelligence.',
+            'My research took place at the CERIST research center. I built deep learning models that predict how often scientific articles will be cited, which also meant preparing large sets of data.',
+          ],
+        },
+        {
+          period: '2019 to 2023',
+          title: 'Meanwhile, I had my first clients',
+          text: [
+            <Fragment key="platforms">As a freelancer, I led the backend of three platforms: <ExternalLink locale="en" href="https://sihaclub.com/">Sihaclub</ExternalLink> for nutrition, Jexury for jewelry and Numisky for tourism.</Fragment>,
+            'I built their user accounts, scheduling and payments, and handled their deployment. Sihaclub grew past a thousand users.',
+            'At the end of 2023, I took a short contract at Felhanout, where I led the backend and guided the developers.',
+          ],
+        },
+        {
+          period: 'April 2024',
+          title: 'Then I joined Sadeem',
+          text: [
+            'I came in as a full‑stack developer. As the company took on bigger products, I moved to the backend to design databases, architecture and APIs.',
+            'The products kept growing, so I took on the servers too. I set up the company’s production servers, the automated deployments and the monitoring.',
+          ],
+        },
+        {
+          period: 'Today',
+          title: 'Now I lead the technical side',
+          text: [
+            'I am the Technical Director of Sadeem, responsible for everything technical: architecture, development, integration and servers.',
+            'I write the specifications and design the architecture before development starts, then guide the developers who build it.',
+          ],
+        },
+      ],
     },
     contact: {
       heading: 'Contact',
-      text: 'Write to me about a project you want to discuss with Sadeem, or about a technical question.',
+      text: 'Write to me about a project, a technical question or anything else related to tech.',
       signature: 'Mohamed El Amine Meghni, Technical Director at Sadeem Informatique',
       resume: 'Download my CV (PDF)',
     },
@@ -130,16 +171,18 @@ export const CONTENT: Record<Locale, SiteContent> = {
     role: 'Directeur technique',
     title: 'Mohamed El Amine Meghni | Directeur technique chez Sadeem',
     description:
-      'Mohamed El Amine Meghni, Directeur technique chez Sadeem Informatique à Alger, dirige les projets depuis les besoins du client jusqu\'à la mise en ligne.',
+      'Mohamed El Amine Meghni, Directeur technique chez Sadeem Informatique à Alger, dirige les projets clients et toute la partie technique de l’entreprise.',
     skipLink: 'Aller au contenu principal',
     navLabel: 'Navigation principale',
     languagesLabel: 'Langues',
     portraitAlt: 'Portrait de Mohamed El Amine Meghni',
     intro: (
       <>
-        Directeur technique chez <ExternalLink locale="fr" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, à Alger.
+        Directeur technique chez <ExternalLink locale="fr" href={COMPANY.url} className="whitespace-nowrap">Sadeem Informatique</ExternalLink>, à Alger. Je suis responsable de tous les besoins techniques de l’entreprise&nbsp;: projets clients, systèmes internes, serveurs et équipe de développement.
       </>
     ),
+    greeting: 'Bonjour, je suis',
+    contactCta: 'Me contacter',
     whatIDo: {
       heading: 'Mon rôle',
       intro: (
@@ -174,22 +217,50 @@ export const CONTENT: Record<Locale, SiteContent> = {
             'Je définis la façon dont les serveurs sont gérés et dont les nouvelles versions sont mises en ligne.',
         },
       ],
+      prompt: 'Envie de parler tech ?',
+      promptDetail: 'Un projet, une question, une idée ou tout autre sujet technique : écrivez‑moi.',
     },
     journey: {
       heading: 'Mon parcours',
-      studies:
-        'J\'ai étudié l\'informatique à l\'université Houari Boumediene d\'Alger, puis j\'y ai fait un master en intelligence artificielle. Mes recherches, au centre de recherche CERIST, utilisaient l\'apprentissage profond pour prédire combien de fois un article scientifique serait cité.',
-      freelance: (
-      <>
-        De 2019 à 2023, j&apos;ai aussi travaillé en freelance et dirigé le développement backend (la partie serveur) de trois plateformes. L&apos;une d&apos;elles, <ExternalLink locale="fr" href="https://sihaclub.com/">Sihaclub</ExternalLink>, propose des programmes de nutrition personnalisés et a dépassé les mille utilisateurs. Les deux autres étaient Jexury, une bijouterie en ligne, et Numisky, un site de tourisme sur l&apos;Algérie. Fin 2023, j&apos;ai eu un contrat court chez Felhanout, où j&apos;ai dirigé le backend et guidé les développeurs.
-      </>
-    ),
-      sadeem:
-        'J\'ai rejoint Sadeem en avril 2024 comme développeur full‑stack. Je suis ensuite passé au backend, où j\'ai conçu les bases de données, l\'architecture et les API, avec leur documentation. Puis j\'ai pris en charge le DevOps : les serveurs de production, les déploiements et la surveillance. Aujourd\'hui, je suis Directeur technique, responsable de toute la partie technique.',
+      chapters: [
+        {
+          period: 'Université',
+          title: 'Tout a commencé par la recherche',
+          text: [
+            'J’ai étudié l’informatique à l’université Houari Boumediene d’Alger, puis j’y ai fait un master en intelligence artificielle.',
+            'J’ai mené mes recherches au centre de recherche CERIST. J’y ai construit des modèles d’apprentissage profond qui prédisent combien de fois un article scientifique sera cité, ce qui demandait aussi de préparer de grands volumes de données.',
+          ],
+        },
+        {
+          period: 'De 2019 à 2023',
+          title: 'En parallèle, mes premiers clients',
+          text: [
+            <Fragment key="platforms">En freelance, j’ai dirigé le backend (la partie serveur) de trois plateformes&nbsp;: <ExternalLink locale="fr" href="https://sihaclub.com/">Sihaclub</ExternalLink> pour la nutrition, Jexury pour la bijouterie et Numisky pour le tourisme.</Fragment>,
+            'J’ai développé les comptes utilisateurs, la planification et les paiements, et je me suis occupé de la mise en ligne. Sihaclub a dépassé les mille utilisateurs.',
+            'Fin 2023, j’ai eu un contrat court chez Felhanout, où j’ai dirigé le backend et guidé les développeurs.',
+          ],
+        },
+        {
+          period: 'Avril 2024',
+          title: 'Puis j’ai rejoint Sadeem',
+          text: [
+            'Je suis arrivé comme développeur full‑stack. Quand l’entreprise a pris des produits plus importants, je suis passé au backend pour concevoir les bases de données, l’architecture et les API.',
+            'Les produits ont continué à grandir, et j’ai aussi pris en charge les serveurs. J’ai mis en place les serveurs de production de l’entreprise, les déploiements automatisés et la surveillance.',
+          ],
+        },
+        {
+          period: 'Aujourd’hui',
+          title: 'Maintenant, je dirige la partie technique',
+          text: [
+            'Je suis Directeur technique de Sadeem, responsable de toute la partie technique : architecture, développement, intégration et serveurs.',
+            'Je rédige les cahiers des charges et je conçois l’architecture avant le début du développement, puis je guide les développeurs qui la réalisent.',
+          ],
+        },
+      ],
     },
     contact: {
       heading: 'Contact',
-      text: 'Écrivez-moi pour parler d\'un projet à confier à Sadeem, ou pour une question technique.',
+      text: 'Écrivez‑moi pour un projet, une question ou tout autre sujet technique.',
       signature: 'Mohamed El Amine Meghni, Directeur technique chez Sadeem Informatique',
       resume: 'Télécharger mon CV (PDF, en anglais)',
     },
@@ -213,16 +284,18 @@ export const CONTENT: Record<Locale, SiteContent> = {
     role: 'المدير التقني',
     title: 'محمد الأمين مغني | المدير التقني في سديم',
     description:
-      'محمد الأمين مغني، المدير التقني في سديم للمعلوماتية بالجزائر العاصمة، يقود المشاريع من متطلبات العميل حتى الإطلاق.',
+      'محمد الأمين مغني، المدير التقني في سديم للمعلوماتية بالجزائر العاصمة، مسؤول عن مشاريع العملاء وكل الاحتياجات التقنية للشركة.',
     skipLink: 'الانتقال إلى المحتوى الرئيسي',
     navLabel: 'القائمة الرئيسية',
     languagesLabel: 'اللغات',
     portraitAlt: 'صورة محمد الأمين مغني',
     intro: (
       <>
-        المدير التقني في <ExternalLink locale="ar" href={COMPANY.url} className="whitespace-nowrap">سديم للمعلوماتية</ExternalLink>، الجزائر العاصمة.
+        المدير التقني في <ExternalLink locale="ar" href={COMPANY.url} className="whitespace-nowrap">سديم للمعلوماتية</ExternalLink>، الجزائر العاصمة. أنا المسؤول عن كل الاحتياجات التقنية للشركة: مشاريع العملاء والأنظمة الداخلية والخوادم وفريق التطوير.
       </>
     ),
+    greeting: 'مرحبًا، أنا',
+    contactCta: 'تواصل معي',
     whatIDo: {
       heading: 'ما أقوم به',
       intro: (
@@ -257,22 +330,50 @@ export const CONTENT: Record<Locale, SiteContent> = {
             'أحدّد طريقة إدارة الخوادم وطريقة نشر الإصدارات الجديدة.',
         },
       ],
+      prompt: 'تودّ الحديث عن التقنية؟',
+      promptDetail: 'مشروع أو سؤال أو فكرة أو أي موضوع تقني آخر: راسلني.',
     },
     journey: {
       heading: 'مسيرتي',
-      studies:
-        'درست الإعلام الآلي في جامعة هواري بومدين بالجزائر العاصمة، ثم تابعت فيها دراسة الماستر في الذكاء الاصطناعي. وفي مركز البحث CERIST، استخدمت في بحثي التعلّم العميق للتنبؤ بعدد المرات التي سيُستشهد فيها بالمقالات العلمية.',
-      freelance: (
-      <>
-        من 2019 إلى 2023، عملت أيضًا بشكل مستقل، وقدت تطوير الواجهة الخلفية (الجزء الذي يعمل على الخادم) لثلاث منصّات. إحداها <ExternalLink locale="ar" href="https://sihaclub.com/">Sihaclub</ExternalLink>، التي تقدّم برامج تغذية مخصّصة وتجاوز عدد مستخدميها الألف. أما الأخريان فهما Jexury، وهو متجر مجوهرات على الإنترنت، وNumisky، وهو موقع للسياحة في الجزائر. وفي نهاية 2023، عملت بعقد قصير في Felhanout، حيث قدت تطوير الواجهة الخلفية ووجّهت المطوّرين.
-      </>
-    ),
-      sadeem:
-        'انضممت إلى سديم في أبريل 2024 مطوّرًا للواجهة والخادم معًا. ثم انتقلت إلى الواجهة الخلفية، فصمّمت قواعد البيانات والبنية التقنية وواجهات API مع توثيقها. بعدها تولّيت DevOps: خوادم الإنتاج ونشر الإصدارات والمراقبة. واليوم أنا المدير التقني، والمسؤول عن كل ما هو تقني.',
+      chapters: [
+        {
+          period: 'الجامعة',
+          title: 'بدأت القصة بالبحث العلمي',
+          text: [
+            'درست الإعلام الآلي في جامعة هواري بومدين بالجزائر العاصمة، ثم تابعت فيها دراسة الماستر في الذكاء الاصطناعي.',
+            'أجريت بحثي في مركز البحث CERIST، حيث بنيت نماذج تعلّم عميق تتنبأ بعدد المرات التي سيُستشهد فيها بالمقالات العلمية، وتطلّب ذلك أيضًا تحضير كميات كبيرة من البيانات.',
+          ],
+        },
+        {
+          period: 'من 2019 إلى 2023',
+          title: 'وفي الوقت نفسه، أوائل عملائي',
+          text: [
+            <Fragment key="platforms">عملت بشكل مستقل وقدت تطوير الواجهة الخلفية (الجزء الذي يعمل على الخادم) لثلاث منصّات: <ExternalLink locale="ar" href="https://sihaclub.com/">Sihaclub</ExternalLink> للتغذية، وJexury للمجوهرات، وNumisky للسياحة.</Fragment>,
+            'طوّرت حسابات المستخدمين والمواعيد والدفع، وتولّيت نشر المنصّات على الخوادم. وتجاوز عدد مستخدمي Sihaclub الألف.',
+            'وفي نهاية 2023، عملت بعقد قصير في Felhanout، حيث قدت تطوير الواجهة الخلفية ووجّهت المطوّرين.',
+          ],
+        },
+        {
+          period: 'أبريل 2024',
+          title: 'ثم انضممت إلى سديم',
+          text: [
+            'بدأت مطوّرًا للواجهة والخادم معًا. ومع انتقال الشركة إلى منتجات أكبر، انتقلت إلى الواجهة الخلفية لأصمّم قواعد البيانات والبنية التقنية وواجهات API.',
+            'واصلت المنتجات نموّها، فتولّيت الخوادم أيضًا: جهّزت خوادم الإنتاج الخاصة بالشركة، والنشر الآلي للإصدارات، والمراقبة.',
+          ],
+        },
+        {
+          period: 'اليوم',
+          title: 'والآن أقود الجانب التقني',
+          text: [
+            'أنا المدير التقني في سديم، والمسؤول عن كل ما هو تقني: البنية التقنية والتطوير والتكامل والخوادم.',
+            'أكتب دفاتر الشروط وأصمّم البنية التقنية قبل بدء التطوير، ثم أوجّه المطوّرين الذين ينفّذونها.',
+          ],
+        },
+      ],
     },
     contact: {
       heading: 'التواصل',
-      text: 'راسلني بشأن مشروع تودّ مناقشته مع سديم، أو لطرح سؤال تقني.',
+      text: 'راسلني بشأن مشروع أو سؤال أو أي موضوع تقني آخر.',
       signature: 'محمد الأمين مغني، المدير التقني في سديم للمعلوماتية',
       resume: 'تحميل سيرتي الذاتية (PDF، بالإنجليزية)',
     },

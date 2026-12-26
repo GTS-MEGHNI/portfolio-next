@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { SOCIAL } from '@/lib/constants'
 import type { SiteContent } from '@/lib/content'
 import { LOCALE_INFO, LOCALES, type Locale } from '@/lib/locales'
 import { cn } from '@/lib/utils'
@@ -18,8 +19,8 @@ export function Hero({ locale, content }: HeroProps) {
     { href: '#contact', label: content.contact.heading },
   ]
   return (
-    <header className="flex flex-wrap items-stretch bg-navy text-white">
-      <div className="flex min-w-0 flex-[1.2_1_360px] flex-col justify-between gap-9 px-gutter pb-[clamp(36px,4.4vw,72px)] pt-[clamp(16px,2vw,32px)]">
+    <header className="grid bg-navy text-white md:grid-cols-2">
+      <div className="flex min-w-0 flex-col justify-between gap-9 px-gutter pb-[clamp(36px,4.4vw,72px)] pt-[clamp(16px,2vw,32px)]">
         {/* When both do not fit on one line, the languages go above the section links, in the corner. */}
         <div className="flex flex-wrap-reverse items-center justify-between gap-x-[clamp(24px,3vw,48px)] text-[clamp(16px,1.3vw,18px)] font-semibold">
           <nav aria-label={content.navLabel} className="flex flex-wrap gap-x-[clamp(14px,2.2vw,30px)]">
@@ -51,18 +52,29 @@ export function Hero({ locale, content }: HeroProps) {
             ))}
           </nav>
         </div>
-        <div className="flex flex-col gap-[clamp(24px,2.4vw,36px)]">
+        <div className="my-auto flex flex-col gap-[clamp(20px,2vw,30px)]">
+          <p className="-mb-2 text-[clamp(22px,2vw,32px)] font-medium leading-[1.3]">
+            {content.greeting}
+          </p>
           {/* The negative margin lines the M's stem up with the text below it. */}
-          <h1 className="ltr:-ml-[0.055em] text-[clamp(56px,9.4vw,168px)] font-extrabold leading-[0.9] tracking-[-0.035em]">
+          <h1 className="ltr:-ml-[0.055em] text-[clamp(44px,6vw,116px)] font-extrabold leading-[0.95] tracking-[-0.035em]">
             {content.nameLines.map((line) => (
               <span key={line} className="block">
                 {line}{' '}
               </span>
             ))}
           </h1>
-          <p className="text-balance text-[clamp(22px,2.2vw,30px)] font-medium leading-[1.3]">
+          <p className="max-w-[560px] text-pretty text-[clamp(20px,1.6vw,26px)] leading-[1.45]">
             {content.intro}
           </p>
+          <div className="mt-1 flex flex-wrap gap-3 text-center text-lg font-bold">
+            <a href="#contact" className="border-2 border-white bg-white px-6 py-3 text-navy hover:border-pale hover:bg-pale focus-visible:outline-white">
+              {content.contactCta}
+            </a>
+            <a href={SOCIAL.resume} download={SOCIAL.resumeFileName} className="border-2 border-white px-6 py-3 hover:bg-white hover:text-navy focus-visible:outline-white">
+              {content.contact.resume}
+            </a>
+          </div>
         </div>
       </div>
       <Image
@@ -73,8 +85,8 @@ export function Hero({ locale, content }: HeroProps) {
         priority
         quality={92}
         // Wider than the column: object-cover scales the photo up to fill the height.
-        sizes="(min-width: 700px) 55vw, 110vw"
-        className="min-h-[clamp(400px,47vw,860px)] w-full min-w-0 flex-[1_1_300px] object-cover object-[46%_8%]"
+        sizes="(min-width: 768px) 55vw, 110vw"
+        className="min-h-[clamp(400px,47vw,860px)] h-full w-full min-w-0 object-cover object-[46%_8%]"
       />
     </header>
   )

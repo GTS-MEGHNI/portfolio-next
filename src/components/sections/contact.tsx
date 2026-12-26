@@ -34,7 +34,7 @@ export function Contact({ locale, content }: ContactProps) {
       <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-1 border-t border-sky pt-5 text-base font-semibold">
         <p>{signature}</p>
         <div className="flex flex-wrap gap-x-7">
-          <a href={SOCIAL.resume} download="Mohamed-El-Amine-Meghni-CV.pdf" className="link py-2.5">
+          <a href={SOCIAL.resume} download={SOCIAL.resumeFileName} className="link py-2.5">
             {resume}
           </a>
           <ExternalLink locale={locale} href={SOCIAL.linkedin} className="py-2.5">

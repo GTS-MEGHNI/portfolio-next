@@ -13,4 +13,6 @@ export const COMPANY = {
 export const SOCIAL = {
   linkedin: 'https://www.linkedin.com/in/mohamed-el-amine-meghni-1684a41a3/',
   resume: '/resume.pdf',
+  /** Name the CV gets when a visitor downloads it. */
+  resumeFileName: 'Mohamed-El-Amine-Meghni-CV.pdf',
 } as const
