@@ -22,6 +22,9 @@ const kufi = Noto_Kufi_Arabic({
 const personId = `${SITE.url}/#person`
 const websiteId = `${SITE.url}/#website`
 
+/** Arabic spellings people search for: with and without the hamza. */
+const ARABIC_NAMES = [CONTENT.ar.name, CONTENT.ar.name.replaceAll('أ', 'ا')]
+
 function profileSchema(locale: Locale): object {
   const { name, role, title, description, schema } = CONTENT[locale]
   const url = localeUrl(locale)
@@ -48,7 +51,7 @@ function profileSchema(locale: Locale): object {
         '@type': 'Person',
         '@id': personId,
         name,
-        ...(name === SITE.name ? {} : { alternateName: SITE.name }),
+        alternateName: [SITE.name, ...ARABIC_NAMES].filter((other) => other !== name),
         jobTitle: role,
         worksFor: { '@type': 'Organization', name: COMPANY.name, url: COMPANY.url },
         alumniOf: { '@type': 'CollegeOrUniversity', name: schema.university },

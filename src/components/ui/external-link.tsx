@@ -18,7 +18,11 @@ export function ExternalLink({ locale, href, children, className }: ExternalLink
   return (
     <a href={href} target="_blank" rel="noopener noreferrer" className={cn('link', className)}>
       {children}
-      <span className="sr-only"> {NEW_TAB_NOTE[locale]}</span>
+      {/* data-nosnippet keeps this note out of Google result descriptions. */}
+      <span className="sr-only" data-nosnippet="">
+        {' '}
+        {NEW_TAB_NOTE[locale]}
+      </span>
     </a>
   )
 }
